@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCSE RS Mock Survival Kit (2026 AQA) — Christianity & Islam</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & DERIVED PALETTE ENGINE (STRICT FLAT-VECTOR, ZERO SHADOWS)
+       ========================================================================== */
+    :root {
+      /* Default Main Color: Warm Cream Parchment (#FAF5EB) */
+      --bg-page: #FAF5EB;
+      --bg-page-pale: #FDFBF7;
+      --card-surface: #F2EAD8;
+      --card-surface-alt: #EAE0CB;
+      --card-secondary: #E6ECE3;     /* Analogous Muted Sage-Olive */
+      --card-tertiary: #F4E4D8;      /* Warm Dusty Terracotta Tint */
+      --callout-bg: #FFFDF9;         /* Soft Off-White Nested Callout */
+      --ink-primary: #231F1D;        /* Rich Espresso Charcoal */
+      --ink-muted: #57504A;
+      --border-strong: #231F1D;
+      --border-hairline: #C9BFA8;
+      --accent-primary: #D95D39;     /* Vivid Burnt Coral */
+      --accent-secondary: #1F6E6D;   /* Deep Teal */
+      --accent-contrast: #FFFDF9;
+    }
+
+    /* Derived Palette 2: Sage Mist (#EFF4EE) */
+    [data-theme="sage"] {
+      --bg-page: #EFF4EE;
+      --bg-page-pale: #F7FAF6;
+      --card-surface: #E1EAE0;
+      --card-surface-alt: #D4E1D3;
+      --card-secondary: #EDE8DC;     /* Complementary Warm Sand */
+      --card-tertiary: #E3E9F0;      /* Cool Slate Tint */
+      --callout-bg: #FAFCFA;
+      --ink-primary: #1B261E;
+      --ink-muted: #49574D;
+      --border-strong: #1B261E;
+      --border-hairline: #B3C2B2;
+      --accent-primary: #1F6E6D;     /* Deep Forest Teal */
+      --accent-secondary: #C85A32;   /* Burnt Amber Accent */
+      --accent-contrast: #FAFCFA;
+    }
+
+    * {
+      box-sizing: border-box;
+      box-shadow: none !important; /* Strict Flat Vector Mandate: No drop shadows */
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* Tracked-out uppercase micro-labels */
+    .micro-label {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* Signature Diagonally Rounded Container Geometry */
+    .diag-card-tl-br {
+      border-radius: 24px 0px 24px 0px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--card-surface);
+    }
+
+    .diag-card-tr-bl {
+      border-radius: 0px 24px 0px 24px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--card-secondary);
+    }
+
+    .diag-card-sub {
+      border-radius: 18px 0px 18px 0px;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--card-surface-alt);
+    }
+
+    /* Nested Off-White Callout Box */
+    .callout-box {
+      background-color: var(--callout-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px 0px 14px 0px;
+    }
+
+    /* Capsule Pill Buttons & Tabs */
+    .pill-tab {
+      border-radius: 9999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--callout-bg);
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.5rem 1.05rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      user-select: none;
+    }
+
+    .pill-tab:hover {
+      background-color: var(--card-surface-alt);
+    }
+
+    .pill-tab.active {
+      background-color: var(--accent-primary);
+      color: var(--accent-contrast);
+      border-color: var(--border-strong);
+    }
+
+    .pill-tab.active-teal {
+      background-color: var(--accent-secondary);
+      color: var(--accent-contrast);
+      border-color: var(--border-strong);
+    }
+
+    /* Flat Custom Range Slider */
+    input[type="range"].flat-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      background: var(--callout-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 9999px;
+      outline: none;
+    }
+
+    input[type="range"].flat-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: var(--accent-primary);
+      border: 1.5px solid var(--border-strong);
+      cursor: pointer;
+    }
+
+    input[type="range"].flat-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: var(--accent-primary);
+      border: 1.5px solid var(--border-strong);
+      cursor: pointer;
+    }
+
+    /* Flat-Vector Interactive Flipcards (Click-to-Toggle Front/Back) */
+    .flipcard {
+      cursor: pointer;
+      border-radius: 20px 0px 20px 0px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--callout-bg);
+      transition: background-color 0.2s ease;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .flipcard.flipped {
+      background-color: var(--card-tertiary);
+      border-radius: 0px 20px 0px 20px;
+    }
+
+    /* Blurt Blur Utility */
+    .blurt-hidden {
+      filter: blur(6px);
+      user-select: none;
+      cursor: pointer;
+      background-color: var(--card-surface-alt);
+      border-radius: 4px;
+      transition: filter 0.2s ease;
+    }
+
+    .blurt-hidden:hover {
+      filter: blur(3px);
+    }
+
+    /* Custom Scrollbar for horizontal pill bars on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Flat Table Styling */
+    .flat-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--callout-bg);
+      border: 1px solid var(--border-strong);
+    }
+
+    .flat-table th,
+    .flat-table td {
+      border: 1px solid var(--border-hairline);
+      padding: 0.75rem 0.9rem;
+      text-align: left;
+    }
+
+    .flat-table th {
+      background-color: var(--card-surface-alt);
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .flat-table tr.selected-row {
+      background-color: var(--card-tertiary);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#D95D39] selection:text-white">
+
+  <!-- ========================================================================
+       STICKY TOP BAR: GLOBAL MOCK READINESS & PALETTE SWITCHER
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-[var(--border-strong)] bg-[var(--bg-page-pale)] px-4 py-3">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 md:flex-row md:items-center md:justify-between">
+      <!-- Brand / Title -->
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <!-- Flat Vector Emblem SVG (Cross + Crescent + Balance) -->
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-tl-xl rounded-br-xl border border-[var(--border-strong)] bg-[var(--accent-primary)] text-[var(--accent-contrast)]">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v18M3 7h18" />
+              <path d="M6 7l-3 6h6l-3-6zM18 7l-3 6h6l-3-6z" />
+            </svg>
+          </div>
+          <div>
+            <span class="micro-label text-[var(--accent-primary)]">AQA 2026 SPEC • Y9 & Y10 EDITION</span>
+            <h1 class="text-base font-extrabold leading-tight sm:text-lg">GCSE RS Mock Survival Kit</h1>
+          </div>
+        </div>
+
+        <!-- Theme Palette Toggle (Demonstrates Derived Color Palette) -->
+        <button id="themeToggleBtn" type="button" class="pill-tab text-xs md:hidden" title="Switch derived color theme">
+          <span class="inline-block h-2.5 w-2.5 rounded-full border border-[var(--border-strong)] bg-[var(--accent-primary)]"></span>
+          <span id="themeLabelMobile">Parchment</span>
+        </button>
+      </div>
+
+      <!-- Global Readiness Bar + Desktop Palette Toggle -->
+      <div class="flex flex-1 items-center gap-4 md:max-w-xl md:justify-end">
+        <div class="w-full rounded-full border border-[var(--border-strong)] bg-[var(--card-surface)] px-3.5 py-1.5">
+          <div class="mb-1 flex items-center justify-between">
+            <span class="micro-label" style="font-size: 0.65rem;">MOCK READINESS SCORE</span>
+            <span id="globalReadinessText" class="text-xs font-extrabold text-[var(--accent-primary)]">15% Ready</span>
+          </div>
+          <div class="h-2.5 w-full overflow-hidden rounded-full border border-[var(--border-strong)] bg-[var(--callout-bg)]">
+            <div id="globalReadinessBar" class="h-full bg-[var(--accent-primary)] transition-all duration-300" style="width: 15%;"></div>
+          </div>
+        </div>
+
+        <button id="themeToggleBtnDesktop" type="button" class="pill-tab hidden shrink-0 text-xs md:inline-flex" title="Switch derived color theme">
+          <span class="inline-block h-2.5 w-2.5 rounded-full border border-[var(--border-strong)] bg-[var(--accent-primary)]"></span>
+          <span id="themeLabelDesktop">Theme: Parchment</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       HERO INTRO BANNER (FLAT VECTOR DIAGONAL CARD)
+       ======================================================================== -->
+  <main class="mx-auto max-w-6xl space-y-10 px-4 py-8 sm:px-6">
+
+    <section class="diag-card-tl-br p-6 sm:p-8">
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
+        <div class="space-y-4 lg:col-span-8">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="micro-label rounded-full border border-[var(--border-strong)] bg-[var(--callout-bg)] px-3 py-1 text-[var(--accent-secondary)]">
+              CHRISTIANITY & ISLAM
+            </span>
+            <span class="micro-label rounded-full border border-[var(--border-strong)] bg-[var(--card-tertiary)] px-3 py-1">
+              UPDATED 2026 AQA FORMAT
+            </span>
+          </div>
+          <h2 class="text-2xl font-extrabold leading-tight sm:text-4xl">
+            No waffle. Straight to the marks. How to boss your Year 9 &amp; 10 RS mocks.
+          </h2>
+          <p class="text-sm text-[var(--ink-muted)] sm:text-base">
+            GCSE Religious Studies isn't about how much you write—it's about hitting AQA's exact mark scheme triggers before the clock runs out. Use this interactive kit to master the <strong>5 question frameworks</strong>, learn how to <strong>bend any belief to sound essential in 12-markers</strong>, and revise smart without reading a textbook 10 times.
+          </p>
+
+          <!-- Quick Jump Pills -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="#section-frameworks" class="pill-tab active">1. 2026 Question Frameworks</a>
+            <a href="#section-12marker" class="pill-tab">2. 12-Mark Belief Manipulator</a>
+            <a href="#section-revision" class="pill-tab">3. Smart Revision &amp; Quotes</a>
+            <a href="#section-denominations" class="pill-tab">4. Denominations &amp; Exam Hacks</a>
+          </div>
+        </div>
+
+        <!-- Flat Vector Graphic + Quick Exam Formula Card -->
+        <div class="callout-box p-5 lg:col-span-4">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="micro-label text-[var(--accent-primary)]">THE GOLDEN RULE</span>
+            <!-- Flat Vector Stopwatch SVG -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="13" r="8" />
+              <path d="M12 9v4l2.5 2.5M9 2h6M12 2v3" />
+            </svg>
+          </div>
+          <p class="text-xl font-extrabold">1 Mark = 1 Minute</p>
+          <p class="mt-1 text-xs text-[var(--ink-muted)]">
+            Every AQA RS paper gives you <strong>1 hour 45 minutes (105 mins)</strong> for <strong>96 marks + 3 SPaG</strong>. That leaves just <strong>6 minutes</strong> of buffer time across the entire exam!
+          </p>
+          <div class="mt-4 grid grid-cols-2 gap-2 border-t border-[var(--border-hairline)] pt-3 text-xs">
+            <div class="rounded-lg border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2">
+              <span class="block font-extrabold text-[var(--accent-secondary)]">AO1 (50%)</span>
+              <span>Knowledge &amp; Understanding</span>
+            </div>
+            <div class="rounded-lg border border-[var(--border-hairline)] bg-[var(--card-tertiary)] p-2">
+              <span class="block font-extrabold text-[var(--accent-primary)]">AO2 (50%)</span>
+              <span>Evaluation &amp; Judgement</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 1: UPDATED 2026 AQA QUESTION BLUEPRINT & TIMING CALCULATOR
+         Interactive Element 1: Capsule Pill Tabs for 1, 2, 4, 5, 12-Mark Frameworks
+         Interactive Element 2: Target Grade & Paper Pacing Slider + Interactive Table
+         ====================================================================== -->
+    <section id="section-frameworks" class="diag-card-tr-bl p-6 sm:p-8">
+      <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="micro-label text-[var(--accent-secondary)]">SECTION 01 • EXAM BLUEPRINT</span>
+          <h2 class="mt-1 text-2xl font-extrabold sm:text-3xl">2026 AQA Question Frameworks</h2>
+          <p class="mt-1 text-sm text-[var(--ink-muted)]">
+            Click each mark value below to unlock the exact sentence-by-sentence recipe examiners look for.
+          </p>
+        </div>
+        <span class="micro-label rounded-full border border-[var(--border-strong)] bg-[var(--callout-bg)] px-3 py-1">
+          AQA 8062 • 5-QUESTION CYCLE
+        </span>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 1A: Capsule Pill Tabs for Question Types -->
+      <div class="no-scrollbar mb-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="AQA Question Mark Types">
+        <button type="button" class="pill-tab active q-tab-btn" data-qtype="1">1-Marker (MCQ)</button>
+        <button type="button" class="pill-tab q-tab-btn" data-qtype="2">2-Marker (Give Two)</button>
+        <button type="button" class="pill-tab q-tab-btn" data-qtype="4">4-Marker (Explain Two)</button>
+        <button type="button" class="pill-tab q-tab-btn" data-qtype="5">5-Marker (+ Scripture)</button>
+        <button type="button" class="pill-tab q-tab-btn" data-qtype="12">12-Marker (Evaluate)</button>
+      </div>
+
+      <!-- Dynamic Framework Display Box -->
+      <div id="frameworkDisplay" class="callout-box p-5 sm:p-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 1B: Target Grade Pacing Adjuster & Interactive Spec Table -->
+      <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <!-- Left: Target Grade Slider -->
+        <div class="diag-card-sub flex flex-col justify-between p-5 lg:col-span-5">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="micro-label text-[var(--accent-primary)]">PACING &amp; GRADE CALIBRATOR</span>
+              <span id="gradeBadge" class="rounded-full border border-[var(--border-strong)] bg-[var(--accent-primary)] px-3 py-0.5 text-xs font-extrabold text-[var(--accent-contrast)]">
+                Target: Grade 7
+              </span>
+            </div>
+            <h3 class="mt-2 text-lg font-bold">Slide to set your mock target grade</h3>
+            <p class="mt-1 text-xs text-[var(--ink-muted)]">
+              Adjusts your target score per 24-mark topic block and shows how fast you need to move.
+            </p>
+
+            <div class="my-5">
+              <input id="gradeSlider" type="range" min="4" max="9" value="7" step="1" class="flat-slider" aria-label="Target GCSE Grade Slider" />
+              <div class="mt-2 flex justify-between text-xs font-bold text-[var(--ink-muted)]">
+                <span>Grade 4</span>
+                <span>Grade 5</span>
+                <span>Grade 6</span>
+                <span>Grade 7</span>
+                <span>Grade 8</span>
+                <span>Grade 9</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="gradeAdviceBox" class="rounded-xl border border-[var(--border-strong)] bg-[var(--callout-bg)] p-4 text-xs">
+            <!-- Dynamic grade advice -->
+          </div>
+        </div>
+
+        <!-- Right: Interactive 2026 AQA Paper Structure Table -->
+        <div class="lg:col-span-7">
+          <div class="mb-2 flex items-center justify-between">
+            <span class="micro-label">2026 AQA PAPER 1 &amp; 2 BREAKDOWN (CLICK A ROW TO INSPECT)</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="flat-table text-xs sm:text-sm" id="aqaSpecTable">
+              <thead>
+                <tr>
+                  <th class="font-extrabold">Question</th>
+                  <th class="font-extrabold">Marks</th>
+                  <th class="font-extrabold">Target Time</th>
+                  <th class="font-extrabold">Skill Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="spec-row cursor-pointer selected-row" data-q="1">
+                  <td class="font-bold">01.1 / 02.1 Multiple Choice</td>
+                  <td>1 mark</td>
+                  <td>30 secs</td>
+                  <td><span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-secondary)] px-2 py-0.5 text-xs font-bold">AO1 Recall</span></td>
+                </tr>
+                <tr class="spec-row cursor-pointer" data-q="2">
+                  <td class="font-bold">01.2 / 02.2 "Give two..."</td>
+                  <td>2 marks</td>
+                  <td>1.5 mins</td>
+                  <td><span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-secondary)] px-2 py-0.5 text-xs font-bold">AO1 List</span></td>
+                </tr>
+                <tr class="spec-row cursor-pointer" data-q="4">
+                  <td class="font-bold">01.3 / 02.3 "Explain two..."</td>
+                  <td>4 marks</td>
+                  <td>4 mins</td>
+                  <td><span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-secondary)] px-2 py-0.5 text-xs font-bold">AO1 Explain</span></td>
+                </tr>
+                <tr class="spec-row cursor-pointer" data-q="5">
+                  <td class="font-bold">01.4 / 02.4 "Explain two + Scripture"</td>
+                  <td>5 marks</td>
+                  <td>5 mins</td>
+                  <td><span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-secondary)] px-2 py-0.5 text-xs font-bold">AO1 + Source</span></td>
+                </tr>
+                <tr class="spec-row cursor-pointer" data-q="12">
+                  <td class="font-bold">01.5 / 02.5 "Evaluate statement"</td>
+                  <td>12 marks (+3 SPaG)</td>
+                  <td>13–14 mins</td>
+                  <td><span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-tertiary)] px-2 py-0.5 text-xs font-bold">AO2 Evaluate</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2 text-xs text-[var(--ink-muted)]">
+            <strong>2026 AQA Reminder:</strong> In Paper 1 (Christianity &amp; Islam), you answer <strong>Beliefs &amp; Teachings</strong> + <strong>Practices</strong> for both religions (4 sections × 24 marks = 96 marks + 3 SPaG on Q01.5).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: THE "IMPORTANCE AMPLIFIER" FOR 12-MARK QUESTIONS
+         How to manipulate/frame any belief or practice so it seems essential!
+         Interactive Element 1: Interactive Belief Amplifier Builder (Topic + Stance + 3 Leverage Steps)
+         Interactive Element 2: 4 Interactive 12-Mark Flipcards (Click to Reveal)
+         ====================================================================== -->
+    <section id="section-12marker" class="diag-card-tl-br p-6 sm:p-8">
+      <div class="mb-6">
+        <span class="micro-label text-[var(--accent-primary)]">SECTION 02 • THE 12-MARKER SECRET WEAPON</span>
+        <h2 class="mt-1 text-2xl font-extrabold sm:text-3xl">How to "Manipulate" Any Belief to Seem Essential</h2>
+        <p class="mt-1 text-sm text-[var(--ink-muted)]">
+          Almost every 12-mark question asks whether one belief or practice is <em>"the most important"</em> or <em>"more important than..."</em>. Examiners don't care which side you pick—they reward <strong>how convincingly you prove that everything else in the religion collapses without it</strong>.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 2A: Interactive Belief Amplifier Builder -->
+      <div class="callout-box p-5 sm:p-6">
+        <div class="flex flex-col gap-4 border-b border-[var(--border-hairline)] pb-4 md:flex-row md:items-center md:justify-between">
+          <div>
+            <span class="micro-label text-[var(--accent-secondary)]">INTERACTIVE ARGUMENT LAB</span>
+            <h3 class="text-lg font-extrabold">Pick a 12-Mark Statement &amp; Bend the Logic</h3>
+          </div>
+
+          <!-- Topic Selector Pills -->
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="pill-tab active amp-topic-btn" data-topic="resurrection">Christianity: Resurrection</button>
+            <button type="button" class="pill-tab amp-topic-btn" data-topic="tawhid">Islam: Tawhid</button>
+            <button type="button" class="pill-tab amp-topic-btn" data-topic="salah">Islam: Salah (Prayer)</button>
+            <button type="button" class="pill-tab amp-topic-btn" data-topic="zakah">Christianity: Eucharist / Charity</button>
+          </div>
+        </div>
+
+        <!-- Stance Switcher + 3 Leverage Step Toggles -->
+        <div class="mt-4 grid grid-cols-1 gap-5 lg:grid-cols-12">
+          <div class="space-y-4 lg:col-span-5">
+            <div>
+              <span class="micro-label mb-2 block">STEP 1: CHOOSE YOUR ANGLE</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" id="stanceForBtn" class="pill-tab active justify-center text-xs">
+                  Agree (Amplify It)
+                </button>
+                <button type="button" id="stanceAgainstBtn" class="pill-tab justify-center text-xs">
+                  Disagree (Counter-Pivot)
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <span class="micro-label mb-2 block">STEP 2: ACTIVATE THE 3 LEVERAGE MOVES</span>
+              <div class="space-y-2" id="leverageMovesContainer">
+                <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-[var(--border-strong)] bg-[var(--card-surface)] p-3 text-xs">
+                  <input type="checkbox" class="leverage-check mt-0.5 h-4 w-4 accent-[#D95D39]" data-move="0" checked />
+                  <div>
+                    <span class="font-extrabold">Move 1: The "Foundation Stone" Claim</span>
+                    <p class="text-[var(--ink-muted)]">Frame this belief as the root—if you remove it, the whole religion loses its meaning.</p>
+                  </div>
+                </label>
+
+                <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-[var(--border-strong)] bg-[var(--card-surface)] p-3 text-xs">
+                  <input type="checkbox" class="leverage-check mt-0.5 h-4 w-4 accent-[#D95D39]" data-move="1" checked />
+                  <div>
+                    <span class="font-extrabold">Move 2: The "Domino Effect" Link</span>
+                    <p class="text-[var(--ink-muted)]">Show how other practices/beliefs ONLY work because of this one.</p>
+                  </div>
+                </label>
+
+                <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-[var(--border-strong)] bg-[var(--card-surface)] p-3 text-xs">
+                  <input type="checkbox" class="leverage-check mt-0.5 h-4 w-4 accent-[#D95D39]" data-move="2" checked />
+                  <div>
+                    <span class="font-extrabold">Move 3: The "Ultimate Stakes" Climax</span>
+                    <p class="text-[var(--ink-muted)]">Connect it to eternal consequences (Salvation, Akhirah, Jannah/Heaven).</p>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Assembled High-Mark Paragraph -->
+          <div class="flex flex-col justify-between rounded-2xl border border-[var(--border-strong)] bg-[var(--card-surface)] p-5 lg:col-span-7">
+            <div>
+              <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <span class="micro-label text-[var(--accent-primary)]">LIVE 12-MARK PARAGRAPH GENERATOR</span>
+                <span id="ampLevelBadge" class="rounded-full border border-[var(--border-strong)] bg-[var(--accent-secondary)] px-3 py-0.5 text-xs font-bold text-[var(--accent-contrast)]">
+                  Band 4 (10–12 Marks)
+                </span>
+              </div>
+              <p id="ampQuestionPrompt" class="mb-3 rounded-lg border border-[var(--border-hairline)] bg-[var(--callout-bg)] p-2.5 text-xs font-bold">
+                Statement: "The Resurrection is the most important Christian belief." Evaluate this statement.
+              </p>
+              <div id="ampParagraphOutput" class="space-y-2.5 text-sm leading-relaxed">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-hairline)] pt-3 text-xs">
+              <span class="text-[var(--ink-muted)]"><strong>Pro Tip:</strong> Use words like <em>"foundational", "redundant", "prerequisite", "outweighs"</em>.</span>
+              <button type="button" id="copyAmpBtn" class="pill-tab text-xs">Copy Model Paragraph</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 2B: 4 Flat-Vector Flipcards for 12-Mark Evaluation Phrases -->
+      <div class="mt-6">
+        <div class="mb-3 flex items-center justify-between">
+          <span class="micro-label">CLICK ANY CARD TO FLIP • 12-MARK POWER SENTENCE STARTERS</span>
+          <span class="text-xs font-semibold text-[var(--ink-muted)]" id="flippedCountText">0 / 4 explored</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Flipcard 1 -->
+          <div class="flipcard p-4" data-card="0" tabindex="0" role="button" aria-label="Flip card 1">
+            <div class="card-front">
+              <span class="micro-label text-[var(--accent-primary)]">MOVE 01 • AMPLIFY</span>
+              <h4 class="mt-2 text-base font-extrabold">The "Without This..." Trap</h4>
+              <p class="mt-2 text-xs text-[var(--ink-muted)]">How to make any belief sound like the oxygen of the religion.</p>
+            </div>
+            <div class="card-back hidden">
+              <span class="micro-label text-[var(--accent-secondary)]">USE THIS PHRASE</span>
+              <p class="mt-2 text-xs font-semibold leading-relaxed">
+                "Without [Belief X], all other Christian/Muslim practices would become completely redundant, because..."
+              </p>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-[var(--border-hairline)] pt-2 text-[11px] font-bold">
+              <span>Tap to flip</span>
+              <span>↻</span>
+            </div>
+          </div>
+
+          <!-- Flipcard 2 -->
+          <div class="flipcard p-4" data-card="1" tabindex="0" role="button" aria-label="Flip card 2">
+            <div class="card-front">
+              <span class="micro-label text-[var(--accent-primary)]">MOVE 02 • PIVOT</span>
+              <h4 class="mt-2 text-base font-extrabold">The "Trojan Horse" Counter</h4>
+              <p class="mt-2 text-xs text-[var(--ink-muted)]">How to flip the argument to prove a rival belief is actually the boss.</p>
+            </div>
+            <div class="card-back hidden">
+              <span class="micro-label text-[var(--accent-secondary)]">USE THIS PHRASE</span>
+              <p class="mt-2 text-xs font-semibold leading-relaxed">
+                "However, [Belief X] could never have happened without [Belief Y] first—making [Belief Y] the true prerequisite..."
+              </p>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-[var(--border-hairline)] pt-2 text-[11px] font-bold">
+              <span>Tap to flip</span>
+              <span>↻</span>
+            </div>
+          </div>
+
+          <!-- Flipcard 3 -->
+          <div class="flipcard p-4" data-card="2" tabindex="0" role="button" aria-label="Flip card 3">
+            <div class="card-front">
+              <span class="micro-label text-[var(--accent-primary)]">MOVE 03 • JUDGE</span>
+              <h4 class="mt-2 text-base font-extrabold">The Mini-Conclusion</h4>
+              <p class="mt-2 text-xs text-[var(--ink-muted)]">Examiners hate sitting on the fence. Drop a mini-verdict after every point.</p>
+            </div>
+            <div class="card-back hidden">
+              <span class="micro-label text-[var(--accent-secondary)]">USE THIS PHRASE</span>
+              <p class="mt-2 text-xs font-semibold leading-relaxed">
+                "This is a compelling argument because it directly impacts a believer's eternal salvation in the afterlife, outweighing..."
+              </p>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-[var(--border-hairline)] pt-2 text-[11px] font-bold">
+              <span>Tap to flip</span>
+              <span>↻</span>
+            </div>
+          </div>
+
+          <!-- Flipcard 4 -->
+          <div class="flipcard p-4" data-card="3" tabindex="0" role="button" aria-label="Flip card 4">
+            <div class="card-front">
+              <span class="micro-label text-[var(--accent-primary)]">MOVE 04 • SECULAR / ALT</span>
+              <h4 class="mt-2 text-base font-extrabold">The "Different Angle" Twist</h4>
+              <p class="mt-2 text-xs text-[var(--ink-muted)]">Use a different denomination or a humanist view to show deep evaluation.</p>
+            </div>
+            <div class="card-back hidden">
+              <span class="micro-label text-[var(--accent-secondary)]">USE THIS PHRASE</span>
+              <p class="mt-2 text-xs font-semibold leading-relaxed">
+                "On the other hand, a Protestant / Humanist would challenge this view by arguing that genuine action matters more than..."
+              </p>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-[var(--border-hairline)] pt-2 text-[11px] font-bold">
+              <span>Tap to flip</span>
+              <span>↻</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: THOROUGH & EFFICIENT REVISION SYSTEM
+         Interactive Element 1: Swiss-Army Quote Bank Table + Blurt Blur Toggle
+         Interactive Element 2: Custom Revision Session Builder + Slider + Progress Bar
+         ====================================================================== -->
+    <section id="section-revision" class="diag-card-tr-bl p-6 sm:p-8">
+      <div class="mb-6">
+        <span class="micro-label text-[var(--accent-secondary)]">SECTION 03 • HIGH-SPEED REVISION</span>
+        <h2 class="mt-1 text-2xl font-extrabold sm:text-3xl">Revise Smarter: Swiss-Army Quotes &amp; Active Recall</h2>
+        <p class="mt-1 text-sm text-[var(--ink-muted)]">
+          Stop copying out pretty notes—that's passive revision and your brain forgets 70% within 24 hours. Instead, memorise <strong>8 "Swiss-Army" quotes</strong> that work across 4+ exam questions, and test yourself using <strong>Blurting</strong>.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 3A: Filterable Swiss-Army Quote Bank + Blurt Mode Toggle -->
+      <div class="callout-box p-5 sm:p-6">
+        <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="pill-tab active quote-filter-btn" data-filter="all">All Quotes (8)</button>
+            <button type="button" class="pill-tab quote-filter-btn" data-filter="christianity">Christianity</button>
+            <button type="button" class="pill-tab quote-filter-btn" data-filter="islam">Islam</button>
+          </div>
+
+          <button type="button" id="blurtToggleBtn" class="pill-tab active-teal">
+            <span>👁️ Blurt Self-Test: OFF</span>
+          </button>
+        </div>
+
+        <p id="blurtHelperBanner" class="mb-3 hidden rounded-lg border border-[var(--border-strong)] bg-[var(--card-tertiary)] px-3 py-2 text-xs font-semibold">
+          <strong>Blurt Mode Active!</strong> Say the blurred source &amp; exam topics out loud, then click any blurred cell to check if you got it right.
+        </p>
+
+        <div class="overflow-x-auto">
+          <table class="flat-table text-xs sm:text-sm" id="quoteTable">
+            <thead>
+              <tr>
+                <th class="font-extrabold">Religion</th>
+                <th class="font-extrabold">Short Easy Quote</th>
+                <th class="font-extrabold">Source</th>
+                <th class="font-extrabold">Topics You Can Drop It Into</th>
+              </tr>
+            </thead>
+            <tbody id="quoteTableBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 3B: Custom Active-Recall Session Builder + Progress Bar -->
+      <div class="mt-6 diag-card-sub p-5 sm:p-6">
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div class="space-y-4 lg:col-span-5">
+            <span class="micro-label text-[var(--accent-primary)]">ACTIVE RECALL TIMER &amp; PLANNER</span>
+            <h3 class="text-lg font-extrabold">Build Tonight's Revision Sprint</h3>
+            <p class="text-xs text-[var(--ink-muted)]">
+              Slide to choose how many minutes you have tonight. We'll split it into high-impact active recall blocks.
+            </p>
+
+            <div>
+              <div class="mb-1 flex justify-between text-xs font-extrabold">
+                <span>Available Time Tonight:</span>
+                <span id="studyMinsLabel" class="text-[var(--accent-primary)]">40 Minutes</span>
+              </div>
+              <input id="studyMinsSlider" type="range" min="20" max="90" step="10" value="40" class="flat-slider" aria-label="Study Minutes Slider" />
+              <div class="mt-1 flex justify-between text-[11px] text-[var(--ink-muted)]">
+                <span>20m (Quick)</span>
+                <span>40m (Sweet Spot)</span>
+                <span>60m</span>
+                <span>90m (Deep)</span>
+              </div>
+            </div>
+
+            <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--callout-bg)] p-3 text-xs">
+              <span class="font-extrabold">The 4-Step "Blurt" Loop:</span>
+              <ol class="mt-1 list-inside list-decimal space-y-1 text-[var(--ink-muted)]">
+                <li>Pick 1 sub-topic (e.g., <em>Muslim Beliefs: Akhirah</em>).</li>
+                <li>Close your book &amp; write everything you know in black pen (5 mins).</li>
+                <li>Open your book &amp; add missing quotes/terms in green pen.</li>
+                <li>Immediately answer one 5-marker using those green-pen facts.</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Dynamic Checklist & Session Progress Bar -->
+          <div class="flex flex-col justify-between rounded-2xl border border-[var(--border-strong)] bg-[var(--callout-bg)] p-5 lg:col-span-7">
+            <div>
+              <div class="mb-2 flex items-center justify-between">
+                <span class="micro-label">YOUR TONIGHT SPRINT CHECKLIST</span>
+                <span id="sprintProgressText" class="text-xs font-extrabold text-[var(--accent-secondary)]">0 / 4 Done</span>
+              </div>
+              <div class="mb-4 h-3 w-full overflow-hidden rounded-full border border-[var(--border-strong)] bg-[var(--card-surface)]">
+                <div id="sprintProgressBar" class="h-full bg-[var(--accent-secondary)] transition-all duration-300" style="width: 0%;"></div>
+              </div>
+
+              <div id="sprintTasksList" class="space-y-2.5">
+                <!-- Populated dynamically by JS based on slider -->
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between border-t border-[var(--border-hairline)] pt-3 text-xs">
+              <span class="text-[var(--ink-muted)]">Tick tasks off as you revise to boost your Mock Readiness score!</span>
+              <button type="button" id="resetSprintBtn" class="pill-tab text-xs">Reset Sprint</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: CHRISTIANITY & ISLAM DENOMINATION CONTRASTS & EXAM HALL HACKS
+         Interactive Element 1: Catholic vs Protestant & Sunni vs Shi'a Switcher
+         Interactive Element 2: Command Word Decoder + Interactive Pre-Mock Checklist
+         ====================================================================== -->
+    <section id="section-denominations" class="diag-card-tl-br p-6 sm:p-8">
+      <div class="mb-6">
+        <span class="micro-label text-[var(--accent-primary)]">SECTION 04 • CONTRASTS &amp; EXAM HALL SURVIVAL</span>
+        <h2 class="mt-1 text-2xl font-extrabold sm:text-3xl">Denomination Contrasts &amp; Command Word Decoder</h2>
+        <p class="mt-1 text-sm text-[var(--ink-muted)]">
+          AQA loves asking for <strong>"two contrasting"</strong> religious beliefs or practices in 4-markers. If you write two beliefs that agree, you lose half the marks!
+        </p>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 4A: Denomination / Branch Contrast Switcher -->
+      <div class="callout-box p-5 sm:p-6">
+        <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="pill-tab active branch-btn" data-branch="christianity">
+              ✝️ Christianity: Catholic vs. Protestant
+            </button>
+            <button type="button" class="pill-tab branch-btn" data-branch="islam">
+              ☪️ Islam: Sunni vs. Shi'a
+            </button>
+          </div>
+          <span class="micro-label text-[var(--accent-secondary)]">4-MARK CONTRAST CHEAT SHEET</span>
+        </div>
+
+        <div id="branchComparisonGrid" class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- INTERACTIVE ELEMENT 4B: Command Word Decoder + Mock Day Checklist -->
+      <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <!-- Command Word Decoder -->
+        <div class="diag-card-sub p-5 lg:col-span-6">
+          <span class="micro-label text-[var(--accent-secondary)]">AQA COMMAND WORD DECODER</span>
+          <h3 class="mt-1 text-lg font-extrabold">What the Examiner Actually Wants</h3>
+          <p class="mt-1 text-xs text-[var(--ink-muted)]">Tap a command word to avoid the #1 Year 9/10 mistakes.</p>
+
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button type="button" class="pill-tab active cmd-btn" data-cmd="contrasting">Contrasting</button>
+            <button type="button" class="pill-tab cmd-btn" data-cmd="influences">Influences</button>
+            <button type="button" class="pill-tab cmd-btn" data-cmd="sacred">Sacred Writings</button>
+            <button type="button" class="pill-tab cmd-btn" data-cmd="evaluate">Evaluate</button>
+          </div>
+
+          <div id="cmdOutputBox" class="mt-4 rounded-xl border border-[var(--border-strong)] bg-[var(--callout-bg)] p-4 text-xs sm:text-sm">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Final Mock Hall Checklist -->
+        <div class="callout-box p-5 lg:col-span-6">
+          <div class="flex items-center justify-between">
+            <span class="micro-label text-[var(--accent-primary)]">EXAM HALL PANIC-PROOF CHECKLIST</span>
+            <span id="examCheckCounter" class="text-xs font-extrabold">1 / 5 Checked</span>
+          </div>
+          <h3 class="mt-1 text-lg font-extrabold">Tick Off Before You Walk In</h3>
+
+          <div class="mt-3 space-y-2 text-xs sm:text-sm" id="examChecklist">
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2.5">
+              <input type="checkbox" class="exam-check h-4 w-4 accent-[#D95D39]" checked />
+              <span><strong>Circle the Religion:</strong> Check whether the page says <em>Christianity</em> or <em>Islam</em> before writing a word.</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2.5">
+              <input type="checkbox" class="exam-check h-4 w-4 accent-[#D95D39]" />
+              <span><strong>Never Leave a 12-Marker Blank:</strong> Even a rushed 4-minute conclusion + 1 point grabs 4–5 marks.</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2.5">
+              <input type="checkbox" class="exam-check h-4 w-4 accent-[#D95D39]" />
+              <span><strong>Paraphrase If You Forget Exact Words:</strong> Writing <em>"In the Bible, Jesus teaches to love your neighbour"</em> still gets the 5th mark!</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2.5">
+              <input type="checkbox" class="exam-check h-4 w-4 accent-[#D95D39]" />
+              <span><strong>Use Key Arabic/Christian Terms:</strong> Drop words like <em>Tawhid, Akhirah, Omnipotent, Agape, Khalifah</em> naturally.</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-2.5">
+              <input type="checkbox" class="exam-check h-4 w-4 accent-[#D95D39]" />
+              <span><strong>Check Q01.5 SPaG:</strong> Capital letters for God, Allah, Bible, Qur'an, Jesus, Muhammad (pbuh) protect your 3 SPaG marks.</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[var(--border-hairline)] py-6 text-center text-xs text-[var(--ink-muted)]">
+      <p class="font-bold text-[var(--ink-primary)]">AQA GCSE Religious Studies (8062) • 2026 Mock Preparation Guide</p>
+      <p class="mt-1">Built for Year 9 &amp; Year 10 students. You've got this—keep your timing sharp and justify every point!</p>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       INTERACTIVE JAVASCRIPT LOGIC
+       ======================================================================== -->
+  <script>
+    (function () {
+      // ----------------------------------------------------------------------
+      // 1. THEME SWITCHER (DEMONSTRATES DERIVED PALETTE FROM MAIN COLOR)
+      // ----------------------------------------------------------------------
+      let currentTheme = 'parchment';
+      const themeBtns = [
+        document.getElementById('themeToggleBtn'),
+        document.getElementById('themeToggleBtnDesktop')
+      ];
+
+      function toggleTheme() {
+        currentTheme = currentTheme === 'parchment' ? 'sage' : 'parchment';
+        if (currentTheme === 'sage') {
+          document.documentElement.setAttribute('data-theme', 'sage');
+          document.getElementById('themeLabelMobile').textContent = 'Sage Mist';
+          document.getElementById('themeLabelDesktop').textContent = 'Theme: Sage Mist';
+        } else {
+          document.documentElement.removeAttribute('data-theme');
+          document.getElementById('themeLabelMobile').textContent = 'Parchment';
+          document.getElementById('themeLabelDesktop').textContent = 'Theme: Parchment';
+        }
+      }
+
+      themeBtns.forEach(btn => btn && btn.addEventListener('click', toggleTheme));
+
+      // ----------------------------------------------------------------------
+      // 2. DATA STORES FOR FRAMEWORKS, 12-MARKER AMPLIFIER, QUOTES & CONTRASTS
+      // ----------------------------------------------------------------------
+      const frameworksData = {
+        "1": {
+          badge: "1 MARK • 30 SECONDS • MULTIPLE CHOICE",
+          title: "The 1-Marker: Quick Recall Snipe",
+          formula: "Read all 4 options → Eliminate 2 obvious fakes → Pick the exact AQA spec term.",
+          steps: [
+            { label: "Step 1", text: "Watch out for 'NOT' or 'Which one of the following is...'—don't rush past the first word." },
+            { label: "Step 2", text: "Tick one box clearly. Never spend more than 30 seconds here—save your energy for the 12-marker!" }
+          ],
+          example: "Q: Which one of the following is the Islamic belief in the oneness of God? [1 mark] → Tick: Tawhid.",
+          trap: "Examiner Trap: Mixing up Christian and Islamic key terms (e.g., picking 'Trinity' on an Islam paper because you're rushing)."
+        },
+        "2": {
+          badge: "2 MARKS • 1.5 MINUTES • LIST TWO",
+          title: "The 2-Marker: Two Bullet Points, Zero Waffle",
+          formula: "Point 1 (1 clear phrase/sentence) + Point 2 (1 distinct phrase/sentence).",
+          steps: [
+            { label: "1st Mark", text: "State one clear, accurate religious belief, practice, or reason." },
+            { label: "2nd Mark", text: "State a SECOND distinct point (not the same idea worded slightly differently)." }
+          ],
+          example: "Q: Give two ways Muslims celebrate Id-ul-Fitr. [2 marks] → 1. Attending special congregational prayers at the mosque. 2. Giving Zakah-ul-Fitr (charity) to the poor.",
+          trap: "Examiner Trap: Writing a whole paragraph! You cannot get 3 marks on a 2-marker—write two crisp points and move on."
+        },
+        "4": {
+          badge: "4 MARKS • 4 MINUTES • P.E. × 2",
+          title: "The 4-Marker: Two Developed Points (P.E. + P.E.)",
+          formula: "[Point 1 + Explain/Develop] + [Point 2 + Explain/Develop]",
+          steps: [
+            { label: "Paragraph 1 (2m)", text: "Point: Give one belief/way/contrast. Explain: Add 'This means that...' or 'Because of this, Christians/Muslims...'" },
+            { label: "Paragraph 2 (2m)", text: "Point: Give a second (or contrasting) belief/way. Explain: Develop it with a concrete religious reason or action." }
+          ],
+          example: "Q: Explain two contrasting ways Christians worship. [4 marks] → One way is liturgical worship, such as a Catholic Mass, where set prayers and readings are followed to connect with global tradition. In contrast, non-liturgical worship (e.g., Baptist services) is informal, allowing believers to express personal emotion spontaneously.",
+          trap: "Examiner Trap: On 'contrasting' questions, if you give two similar points (e.g., praying and singing hymns), the second point scores 0!"
+        },
+        "5": {
+          badge: "5 MARKS • 5 MINUTES • P.E. + P.E.S.",
+          title: "The 5-Marker: Explain Two + Sacred Writing",
+          formula: "[Point 1 + Explain (2m)] + [Point 2 + Explain (2m)] + [Quote/Scripture Link (1m)]",
+          steps: [
+            { label: "Marks 1–2", text: "Point 1 + clear explanation of how it affects believers or what it teaches." },
+            { label: "Marks 3–4", text: "Point 2 + clear explanation." },
+            { label: "Mark 5 (The Bonus)", text: "Link a sacred text accurately: 'In the Bible/Qur'an it says...' (Paraphrasing accurately still gets the mark!)." }
+          ],
+          example: "Q: Explain two Muslim beliefs about Malaikah (angels). Refer to sacred writings in your answer. [5 marks] → First, Muslims believe angels are sinless messengers created from light who obey Allah completely. Second, angels record every human deed for the Day of Judgement; the Qur'an teaches that 'noble recorders' sit on each shoulder writing down good and bad actions.",
+          trap: "Examiner Trap: Dropping a random quote at the end without explaining how it proves your point. Always add '...which shows that...'"
+        },
+        "12": {
+          badge: "12 MARKS (+3 SPaG) • 13–14 MINUTES • F.A.R.M. STRUCTURE",
+          title: "The 12-Marker: F.A.R.M. Evaluation Blueprint",
+          formula: "For (PEEL + Quote) → Against (PEEL + Contrast) → Religious Nuance → Final Verdict",
+          steps: [
+            { label: "Para 1: FOR (4m)", text: "Agree strongly with the statement. Use a quote + 'Importance Amplifier' (show why the whole religion depends on it) + mini-conclusion." },
+            { label: "Para 2: AGAINST (4m)", text: "Present a strong counter-argument (different denomination, rival belief, or non-religious view) + explain why it challenges the statement." },
+            { label: "Para 3: DEEPEN (2m)", text: "Add a second angle on either side (e.g., 'Furthermore, some Christians/Muslims would argue...')." },
+            { label: "Para 4: VERDICT (2m)", text: "Clear conclusion: 'In conclusion, the statement is [convincing/unconvincing] because...' Weigh both sides—never sit on the fence!" }
+          ],
+          example: "Top Band Secret: Use evaluative signposts in EVERY paragraph: 'This is a convincing argument because...', 'However, a stronger argument is...', 'Ultimately, this outweighs...'",
+          trap: "Examiner Trap: Writing 3 paragraphs that all AGREE with the statement. Without a balanced counter-argument, AQA caps your mark at 6/12!"
+        }
+      };
+
+      const gradeCalibration = {
+        "4": { target24: "11 / 24 marks per section", advice: "Focus on nailing every 1, 2, 4, and 5-marker first. In 12-markers, write one clear paragraph FOR and one AGAINST with a short conclusion to secure 5–6/12." },
+        "5": { target24: "13 / 24 marks per section", advice: "Make sure you never miss the 5th mark on 5-markers by always naming the Bible or Qur'an. Aim for 6–7/12 on evaluation essays." },
+        "6": { target24: "16 / 24 marks per section", advice: "Ensure your 4-markers have true contrasts (e.g., Catholic vs Protestant) and your 12-markers include at least one accurate quote." },
+        "7": { target24: "18 / 24 marks per section", advice: "Grade 7 unlocks when you add 'mini-conclusions' inside every 12-marker paragraph explaining WHY one argument is stronger than the other." },
+        "8": { target24: "20 / 24 marks per section", advice: "Use the 'Importance Amplifier' technique on 12-markers to show how one belief makes other beliefs possible, plus specialist Arabic/Christian vocabulary." },
+        "9": { target24: "22+ / 24 marks per section", advice: "Grade 9 precision: zero wasted words on 1–5 markers so you have a full 15 minutes for 12-markers, weighing denominational nuances and achieving 3/3 SPaG." }
+      };
+
+      const amplifierData = {
+        resurrection: {
+          prompt: 'Statement: "The Resurrection is the most important Christian belief." Evaluate this statement.',
+          forMoves: [
+            "<strong>[Foundation Hook]</strong> Christians would strongly agree because the Resurrection is the entire foundation of Christian faith; without Jesus rising from the dead, Christianity would simply be a philosophy rather than a religion of salvation.",
+            "<strong>[Domino Effect]</strong> Furthermore, it validates every other Christian belief—it proves Jesus was truly the Son of God (Incarnation) and confirms that his death on the cross (Crucifixion) actually defeated sin, as St Paul states: <em>'If Christ has not been raised, our faith is futile.'</em>",
+            "<strong>[Ultimate Stakes]</strong> Ultimately, this outweighs all other beliefs because it gives Christians the guarantee of eternal life in Heaven, making it the decisive turning point of human history."
+          ],
+          againstMoves: [
+            "<strong>[Foundation Hook]</strong> On the other hand, many Christians would argue that the Incarnation (or Crucifixion) is even more fundamental, because Jesus could never have been resurrected if God had not first become human in flesh.",
+            "<strong>[Domino Effect]</strong> Moreover, in daily Christian life, the teaching of <em>Agape</em> (selfless love) and Jesus' crucifixion are what actively inspire believers to help the poor and seek forgiveness today.",
+            "<strong>[Ultimate Stakes]</strong> Therefore, while the Resurrection is vital, it is actually the consequence of the Incarnation and Crucifixion, meaning those beliefs hold the primary position."
+          ]
+        },
+        tawhid: {
+          prompt: 'Statement: "Tawhid is the most important belief in Islam." Evaluate this statement.',
+          forMoves: [
+            "<strong>[Foundation Hook]</strong> Muslims would overwhelmingly agree because Tawhid—the absolute oneness and uniqueness of Allah—is the bedrock of Islam; rejecting it (Shirk) is the single unforgivable sin.",
+            "<strong>[Domino Effect]</strong> Every other Islamic belief and practice only exists because of Tawhid: Muslims pray Salah five times a day, fast during Ramadan, and follow the Qur'an solely because there is one Supreme Creator who commands their obedience (<em>'He is Allah, the One'</em> — Surah 112).",
+            "<strong>[Ultimate Stakes]</strong> Consequently, Tawhid outweighs all other beliefs because accepting it is the first half of the Shahadah and the non-negotiable ticket to entering Jannah (Paradise) on the Day of Judgement."
+          ],
+          againstMoves: [
+            "<strong>[Foundation Hook]</strong> However, some might argue that Risalah (Prophethood) or the Qur'an is equally indispensable, because without Prophet Muhammad (pbuh) delivering Allah's revelation, humans would never have known the true nature of Tawhid.",
+            "<strong>[Domino Effect]</strong> Similarly, belief in Akhirah (the Afterlife) is what practically motivates Muslims to avoid sin and perform good deeds every single day.",
+            "<strong>[Ultimate Stakes]</strong> Thus, while Tawhid is the core principle, it relies on Risalah to be communicated to humanity, making both equally essential."
+          ]
+        },
+        salah: {
+          prompt: 'Statement: "Salah (prayer) is the most important Pillar of Islam." Evaluate this statement.',
+          forMoves: [
+            "<strong>[Foundation Hook]</strong> Many Muslims argue Salah is the most vital Pillar because it is the daily lifeline connecting a believer directly to Allah five times every day, keeping faith alive rather than abstract.",
+            "<strong>[Domino Effect]</strong> In fact, Salah empowers Muslims to fulfil all the other Pillars—it builds the self-discipline needed to fast during Sawm and reminds them to be generous with Zakah, as the Qur'an states: <em>'Indeed, prayer prohibits immorality and wrongdoing.'</em>",
+            "<strong>[Ultimate Stakes]</strong> Because the Prophet Muhammad (pbuh) taught that Salah is the very first deed a person will be questioned about on the Day of Judgement, it holds supreme importance."
+          ],
+          againstMoves: [
+            "<strong>[Foundation Hook]</strong> Conversely, Muslims would argue that the Shahadah (declaration of faith) is far more foundational, because without sincerely believing in the Shahadah first, performing the physical movements of Salah is completely invalid.",
+            "<strong>[Domino Effect]</strong> Others would highlight Zakah (charity), arguing that while Salah benefits the individual's soul, Zakah actively rescues the poor from poverty and creates social justice across the Ummah.",
+            "<strong>[Ultimate Stakes]</strong> Therefore, the Shahadah outweighs Salah as the essential starting point of being a Muslim."
+          ]
+        },
+        zakah: {
+          prompt: 'Statement: "Helping the poor is more important for Christians than going to church." Evaluate this statement.',
+          forMoves: [
+            "<strong>[Foundation Hook]</strong> Many Christians would agree because Jesus explicitly taught that true faith is proven through compassionate action, not just words, famously stating: <em>'Love your neighbour as yourself.'</em>",
+            "<strong>[Domino Effect]</strong> In the Parable of the Sheep and the Goats, Jesus directly links feeding the hungry and clothing the poor to serving Christ himself, showing that social action is the ultimate test of genuine Christian discipleship.",
+            "<strong>[Ultimate Stakes]</strong> Since Jesus warns that those who ignore the poor face eternal separation from God, active charity clearly outweighs simply attending a weekly church service."
+          ],
+          againstMoves: [
+            "<strong>[Foundation Hook]</strong> However, many Christians—especially Catholics—would argue that attending church to receive the Eucharist is essential because it provides the spiritual grace needed to love others in the first place.",
+            "<strong>[Domino Effect]</strong> Church worship obeys the Ten Commandments ('Keep the Sabbath holy') and unites the Christian community so they can organise global charity work like CAFOD or Christian Aid.",
+            "<strong>[Ultimate Stakes]</strong> Therefore, church worship and charity are two sides of the same coin, with worship providing the spiritual fuel for action."
+          ]
+        }
+      };
+
+      const swissArmyQuotes = [
+        { religion: "christianity", tag: "Christianity", quote: '"Love your neighbour as yourself."', source: "Mark 12:31 (Bible)", topics: "Charity, Agape, Evangelism, Forgiveness, Poverty, Prejudice" },
+        { religion: "christianity", tag: "Christianity", quote: '"In the beginning was the Word, and the Word was with God."', source: "John 1:1 (Bible)", topics: "Creation, Trinity, Nature of God, Incarnation, Authority of Scripture" },
+        { religion: "christianity", tag: "Christianity", quote: '"For God so loved the world that he gave his one and only Son."', source: "John 3:16 (Bible)", topics: "Incarnation, Crucifixion, Salvation, Atonement, Omnibenevolence" },
+        { religion: "christianity", tag: "Christianity", quote: '"If Christ has not been raised, our faith is futile."', source: "1 Corinthians 15:14", topics: "Resurrection, Ascension, Life After Death, Easter" },
+        { religion: "islam", tag: "Islam", quote: '"He is Allah, the One and Only."', source: "Qur'an 112:1 (Surah Ikhlas)", topics: "Tawhid, Nature of Allah, Shahadah, Rejecting Shirk" },
+        { religion: "islam", tag: "Islam", quote: '"Indeed, prayer prohibits immorality and wrongdoing."', source: "Qur'an 29:45", topics: "Salah, Mosque Worship, Moral Living, Five Pillars" },
+        { religion: "islam", tag: "Islam", quote: '"We are closer to him than [his] jugular vein."', source: "Qur'an 50:16", topics: "Immanence of Allah, Omniscience, Angels, Akhirah" },
+        { religion: "islam", tag: "Islam", quote: '"And establish prayer and give Zakah."', source: "Qur'an 2:43", topics: "Five Pillars, Zakah, Khums, Charity, Ummah" }
+      ];
+
+      const branchesData = {
+        christianity: [
+          {
+            title: "Catholic Christians",
+            badge: "TRADITIONAL • SACRAMENTAL",
+            points: [
+              "<strong>Eucharist:</strong> Believe in <em>Transubstantiation</em>—the bread and wine literally become the body and blood of Jesus.",
+              "<strong>Baptism:</strong> Practise <em>Infant Baptism</em> to wash away Original Sin and welcome babies into the Church.",
+              "<strong>Authority:</strong> Guided by the Bible AND Church Tradition / the Pope.",
+              "<strong>Worship:</strong> Liturgical worship (set Mass structure, incense, vestments, statues)."
+            ]
+          },
+          {
+            title: "Protestant Christians (e.g., Baptist / Pentecostal)",
+            badge: "SCRIPTURE-FOCUSED • REFORMED",
+            points: [
+              "<strong>Eucharist:</strong> View Holy Communion as a symbolic <em>memorial</em> remembering Jesus' sacrifice.",
+              "<strong>Baptism:</strong> Many (like Baptists) practise <em>Believers' Baptism</em> by full immersion when old enough to choose.",
+              "<strong>Authority:</strong> <em>Sola Scriptura</em>—the Bible alone is the ultimate authority.",
+              "<strong>Worship:</strong> Non-liturgical / informal worship with spontaneous prayer, sermons, and contemporary music."
+            ]
+          }
+        ],
+        islam: [
+          {
+            title: "Sunni Muslims (~85–90% of Muslims)",
+            badge: "6 ARTICLES OF FAITH • 5 PILLARS",
+            points: [
+              "<strong>Leadership after Muhammad (pbuh):</strong> Believe Abu Bakr was rightly elected as the first Caliph.",
+              "<strong>Core Beliefs:</strong> Follow the <em>Six Articles of Faith</em> (Tawhid, Angels, Holy Books, Prophets, Akhirah, Al-Qadr).",
+              "<strong>Core Practices:</strong> Follow the <em>Five Pillars of Islam</em> (Shahadah, Salah, Zakah, Sawm, Hajj).",
+              "<strong>Prayer (Salah):</strong> Pray 5 distinct times a day with arms folded."
+            ]
+          },
+          {
+            title: "Shi'a Muslims (~10–15% of Muslims)",
+            badge: "5 ROOTS (USUL AD-DIN) • 10 OBLIGATORY ACTS",
+            points: [
+              "<strong>Leadership after Muhammad (pbuh):</strong> Believe Ali (the Prophet's cousin/son-in-law) was appointed by Allah as the first Imam (<em>Imamate</em>).",
+              "<strong>Core Beliefs:</strong> Follow the <em>Five Roots of Usul ad-Din</em> (Tawhid, Adalat [Divine Justice], Nubuwwah, Imamate, Mi'ad).",
+              "<strong>Core Practices:</strong> Follow the <em>Ten Obligatory Acts</em>, including <em>Khums</em> (20% savings tax) and <em>Jihad</em>.",
+              "<strong>Prayer (Salah):</strong> Often combine Dhuhr/Asr and Maghrib/Isha into 3 prayer times, resting forehead on a clay tablet (<em>turbah</em>)."
+            ]
+          }
+        ]
+      };
+
+      const commandWordsData = {
+        contrasting: {
+          title: '"Contrasting" (Found in 4-Mark Questions)',
+          rule: "Your two points MUST show a difference or disagreement!",
+          good: "Good: 'Catholic Christians believe in infant baptism to remove Original Sin, whereas Baptist Christians practise believers' baptism by full immersion.'",
+          bad: "Bad: 'Christians pray at home and they also pray in church.' (Too similar—loses marks!)"
+        },
+        influences: {
+          title: '"How does [Belief X] influence a believer?" (Found in 4 & 5-Markers)',
+          rule: "Don't just describe the belief—explain what it makes a Christian or Muslim DO, THINK, or FEEL today!",
+          good: "Good: 'Belief in Akhirah (afterlife) influences Muslims to avoid haram actions like gambling and to give Zakah, knowing angels are recording their deeds.'",
+          bad: "Bad: 'Muslims believe in Akhirah which means life after death and Jannah.' (Only describes, doesn't show influence!)"
+        },
+        sacred: {
+          title: '"Refer to sacred writings or another source of wisdom" (5-Markers)',
+          rule: "You only need ONE clear reference to unlock the 5th mark, and you can paraphrase if you forget exact words.",
+          good: "Good: 'In the Bible, Jesus teaches to love your neighbour, which encourages Christians to volunteer at food banks.'",
+          bad: "Bad: 'God wants people to be nice.' (Doesn't name a sacred source like the Bible, Qur'an, Hadith, or Catechism!)"
+        },
+        evaluate: {
+          title: '"Evaluate this statement" (12-Mark Essays)',
+          rule: "Weigh up arguments FOR and AGAINST, judge which is stronger, and reach a clear conclusion.",
+          good: "Good: 'This argument is stronger because without Tawhid, no other Pillar of Islam holds any meaning.'",
+          bad: "Bad: Listing facts without saying whether they support or challenge the statement."
+        }
+      };
+
+      // ----------------------------------------------------------------------
+      // 3. RENDERERS & EVENT WIRING
+      // ----------------------------------------------------------------------
+
+      // --- Section 1A: Question Framework Tabs ---
+      const frameworkDisplay = document.getElementById('frameworkDisplay');
+      const qTabBtns = document.querySelectorAll('.q-tab-btn');
+      const specRows = document.querySelectorAll('.spec-row');
+
+      function renderFramework(qType) {
+        const data = frameworksData[qType];
+        qTabBtns.forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.qtype === qType);
+        });
+        specRows.forEach(row => {
+          row.classList.toggle('selected-row', row.dataset.q === qType);
+        });
+
+        frameworkDisplay.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-hairline)] pb-3">
+            <span class="micro-label text-[var(--accent-primary)]">${data.badge}</span>
+            <span class="rounded-full border border-[var(--border-strong)] bg-[var(--card-surface)] px-3 py-0.5 text-xs font-extrabold">
+              Formula: ${data.formula}
+            </span>
+          </div>
+          <h3 class="mt-3 text-xl font-extrabold">${data.title}</h3>
+          <div class="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+            ${data.steps.map(s => `
+              <div class="rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-3.5 text-xs sm:text-sm">
+                <span class="micro-label text-[var(--accent-secondary)]">${s.label}</span>
+                <p class="mt-1">${s.text}</p>
+              </div>
+            `).join('')}
+          </div>
+          <div class="mt-4 grid grid-cols-1 gap-3 lg:grid-cols-12">
+            <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--card-secondary)] p-3.5 text-xs lg:col-span-7">
+              <span class="micro-label text-[var(--accent-secondary)]">MODEL EXAMPLE</span>
+              <p class="mt-1 font-medium leading-relaxed">${data.example}</p>
+            </div>
+            <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--card-tertiary)] p-3.5 text-xs lg:col-span-5">
+              <span class="micro-label text-[var(--accent-primary)]">WATCH OUT</span>
+              <p class="mt-1 font-medium leading-relaxed">${data.trap}</p>
+            </div>
+          </div>
+        `;
+      }
+
+      qTabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          renderFramework(btn.dataset.qtype);
+          exploredState.viewedFramework = true;
+          updateGlobalReadiness();
+        });
+      });
+
+      specRows.forEach(row => {
+        row.addEventListener('click', () => {
+          renderFramework(row.dataset.q);
+          exploredState.viewedFramework = true;
+          updateGlobalReadiness();
+        });
+      });
+
+      // --- Section 1B: Target Grade Slider ---
+      const gradeSlider = document.getElementById('gradeSlider');
+      const gradeBadge = document.getElementById('gradeBadge');
+      const gradeAdviceBox = document.getElementById('gradeAdviceBox');
+
+      function updateGradeCalibrator() {
+        const g = gradeSlider.value;
+        const info = gradeCalibration[g];
+        gradeBadge.textContent = `Target: Grade ${g}`;
+        gradeAdviceBox.innerHTML = `
+          <div class="flex items-center justify-between border-b border-[var(--border-hairline)] pb-1.5 font-extrabold">
+            <span>Benchmark per 24m Section:</span>
+            <span class="text-[var(--accent-primary)]">${info.target24}</span>
+          </div>
+          <p class="mt-2 leading-relaxed text-[var(--ink-muted)]">${info.advice}</p>
+        `;
+      }
+
+      gradeSlider.addEventListener('input', () => {
+        updateGradeCalibrator();
+        exploredState.adjustedGrade = true;
+        updateGlobalReadiness();
+      });
+
+      // --- Section 2A: 12-Marker Belief Amplifier Builder ---
+      let currentAmpTopic = 'resurrection';
+      let currentAmpStance = 'for';
+
+      const ampTopicBtns = document.querySelectorAll('.amp-topic-btn');
+      const stanceForBtn = document.getElementById('stanceForBtn');
+      const stanceAgainstBtn = document.getElementById('stanceAgainstBtn');
+      const leverageChecks = document.querySelectorAll('.leverage-check');
+      const ampQuestionPrompt = document.getElementById('ampQuestionPrompt');
+      const ampParagraphOutput = document.getElementById('ampParagraphOutput');
+      const ampLevelBadge = document.getElementById('ampLevelBadge');
+
+      function renderAmplifier() {
+        const topicObj = amplifierData[currentAmpTopic];
+        ampQuestionPrompt.textContent = topicObj.prompt;
+
+        const movesList = currentAmpStance === 'for' ? topicObj.forMoves : topicObj.againstMoves;
+        const activeIndices = Array.from(leverageChecks)
+          .filter(cb => cb.checked)
+          .map(cb => parseInt(cb.dataset.move, 10));
+
+        if (activeIndices.length === 0) {
+          ampParagraphOutput.innerHTML = `<p class="italic text-[var(--ink-muted)]">Tick at least one Leverage Move on the left to build your paragraph!</p>`;
+          ampLevelBadge.textContent = "0 Moves Selected";
+          return;
+        }
+
+        const levels = {
+          1: "Band 2 (4–6 Marks • Basic Point)",
+          2: "Band 3 (7–9 Marks • Developed)",
+          3: "Band 4 (10–12 Marks • Full Evaluation)"
+        };
+        ampLevelBadge.textContent = levels[activeIndices.length];
+
+        ampParagraphOutput.innerHTML = activeIndices
+          .map(idx => `<p class="rounded-lg border border-[var(--border-hairline)] bg-[var(--callout-bg)] p-2.5">${movesList[idx]}</p>`)
+          .join('');
+      }
+
+      ampTopicBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentAmpTopic = btn.dataset.topic;
+          ampTopicBtns.forEach(b => b.classList.toggle('active', b === btn));
+          renderAmplifier();
+          exploredState.usedAmplifier = true;
+          updateGlobalReadiness();
+        });
+      });
+
+      stanceForBtn.addEventListener('click', () => {
+        currentAmpStance = 'for';
+        stanceForBtn.classList.add('active');
+        stanceAgainstBtn.classList.remove('active');
+        renderAmplifier();
+      });
+
+      stanceAgainstBtn.addEventListener('click', () => {
+        currentAmpStance = 'against';
+        stanceAgainstBtn.classList.add('active');
+        stanceForBtn.classList.remove('active');
+        renderAmplifier();
+      });
+
+      leverageChecks.forEach(cb => cb.addEventListener('change', renderAmplifier));
+
+      document.getElementById('copyAmpBtn').addEventListener('click', function () {
+        const plainText = ampParagraphOutput.innerText;
+        const tempInput = document.createElement('textarea');
+        tempInput.value = plainText;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          this.textContent = "Copied to Clipboard!";
+          setTimeout(() => { this.textContent = "Copy Model Paragraph"; }, 1800);
+        } catch (e) {
+          this.textContent = "Select & Copy Above";
+        }
+        document.body.removeChild(tempInput);
+      });
+
+      // --- Section 2B: Flipcards ---
+      const flipcards = document.querySelectorAll('.flipcard');
+      const flippedSet = new Set();
+
+      flipcards.forEach(card => {
+        function toggleFlip() {
+          card.classList.toggle('flipped');
+          card.querySelector('.card-front').classList.toggle('hidden');
+          card.querySelector('.card-back').classList.toggle('hidden');
+          flippedSet.add(card.dataset.card);
+          document.getElementById('flippedCountText').textContent = `${flippedSet.size} / 4 explored`;
+          updateGlobalReadiness();
+        }
+        card.addEventListener('click', toggleFlip);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleFlip();
+          }
+        });
+      });
+
+      // --- Section 3A: Swiss-Army Quote Table & Blurt Mode ---
+      let quoteFilter = 'all';
+      let blurtMode = false;
+      const quoteTableBody = document.getElementById('quoteTableBody');
+      const quoteFilterBtns = document.querySelectorAll('.quote-filter-btn');
+      const blurtToggleBtn = document.getElementById('blurtToggleBtn');
+      const blurtHelperBanner = document.getElementById('blurtHelperBanner');
+
+      function renderQuotes() {
+        const filtered = swissArmyQuotes.filter(q => quoteFilter === 'all' || q.religion === quoteFilter);
+        quoteTableBody.innerHTML = filtered.map(q => `
+          <tr>
+            <td>
+              <span class="rounded-full border border-[var(--border-strong)] ${q.religion === 'christianity' ? 'bg-[var(--card-secondary)]' : 'bg-[var(--card-tertiary)]'} px-2.5 py-0.5 text-xs font-bold">
+                ${q.tag}
+              </span>
+            </td>
+            <td class="font-bold">${q.quote}</td>
+            <td class="${blurtMode ? 'blurt-hidden' : ''}" onclick="this.classList.remove('blurt-hidden')">${q.source}</td>
+            <td class="${blurtMode ? 'blurt-hidden' : ''}" onclick="this.classList.remove('blurt-hidden')">${q.topics}</td>
+          </tr>
+        `).join('');
+      }
+
+      quoteFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          quoteFilter = btn.dataset.filter;
+          quoteFilterBtns.forEach(b => b.classList.toggle('active', b === btn));
+          renderQuotes();
+        });
+      });
+
+      blurtToggleBtn.addEventListener('click', () => {
+        blurtMode = !blurtMode;
+        blurtToggleBtn.innerHTML = blurtMode ? '<span>🙈 Blurt Self-Test: ON</span>' : '<span>👁️ Blurt Self-Test: OFF</span>';
+        blurtHelperBanner.classList.toggle('hidden', !blurtMode);
+        renderQuotes();
+        if (blurtMode) {
+          exploredState.testedBlurt = true;
+          updateGlobalReadiness();
+        }
+      });
+
+      // --- Section 3B: Revision Sprint Builder & Progress Bar ---
+      const studyMinsSlider = document.getElementById('studyMinsSlider');
+      const studyMinsLabel = document.getElementById('studyMinsLabel');
+      const sprintTasksList = document.getElementById('sprintTasksList');
+      const sprintProgressBar = document.getElementById('sprintProgressBar');
+      const sprintProgressText = document.getElementById('sprintProgressText');
+      let sprintCompleted = [false, false, false, false];
+
+      function renderSprint() {
+        const mins = parseInt(studyMinsSlider.value, 10);
+        studyMinsLabel.textContent = `${mins} Minutes`;
+
+        const m1 = Math.round(mins * 0.2);
+        const m2 = Math.round(mins * 0.25);
+        const m3 = Math.round(mins * 0.25);
+        const m4 = mins - (m1 + m2 + m3);
+
+        const tasks = [
+          { time: `${m1} mins`, title: "Blank-Page Blurt", desc: "Write everything you recall on 1 topic (e.g., Christian Practices) from memory." },
+          { time: `${m2} mins`, title: "Green-Pen Gap Fill", desc: "Check your notes and add missed keywords/quotes in a different colour." },
+          { time: `${m3} mins`, title: "Timed 4-Mark & 5-Mark Drill", desc: "Answer one 'contrasting' 4-marker + one 5-marker with scripture under strict time." },
+          { time: `${m4} mins`, title: "12-Marker Skeleton Plan", desc: "Write 2 bullets FOR, 2 bullets AGAINST + a 2-sentence verdict on a past question." }
+        ];
+
+        sprintTasksList.innerHTML = tasks.map((t, idx) => `
+          <label class="flex cursor-pointer items-start gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--card-surface)] p-3 text-xs">
+            <input type="checkbox" class="sprint-task-cb mt-0.5 h-4 w-4 accent-[#1F6E6D]" data-idx="${idx}" ${sprintCompleted[idx] ? 'checked' : ''} />
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-extrabold ${sprintCompleted[idx] ? 'line-through opacity-60' : ''}">${t.title}</span>
+                <span class="rounded-full border border-[var(--border-strong)] bg-[var(--callout-bg)] px-2 py-0.5 text-[11px] font-bold">${t.time}</span>
+              </div>
+              <p class="mt-0.5 text-[var(--ink-muted)]">${t.desc}</p>
+            </div>
+          </label>
+        `).join('');
+
+        document.querySelectorAll('.sprint-task-cb').forEach(cb => {
+          cb.addEventListener('change', () => {
+            sprintCompleted[parseInt(cb.dataset.idx, 10)] = cb.checked;
+            updateSprintProgress();
+            renderSprint();
+          });
+        });
+
+        updateSprintProgress();
+      }
+
+      function updateSprintProgress() {
+        const done = sprintCompleted.filter(Boolean).length;
+        const pct = Math.round((done / 4) * 100);
+        sprintProgressBar.style.width = `${pct}%`;
+        sprintProgressText.textContent = `${done} / 4 Done`;
+        updateGlobalReadiness();
+      }
+
+      studyMinsSlider.addEventListener('input', renderSprint);
+      document.getElementById('resetSprintBtn').addEventListener('click', () => {
+        sprintCompleted = [false, false, false, false];
+        renderSprint();
+      });
+
+      // --- Section 4A: Denomination / Branch Contrasts ---
+      const branchBtns = document.querySelectorAll('.branch-btn');
+      const branchComparisonGrid = document.getElementById('branchComparisonGrid');
+
+      function renderBranches(branchKey) {
+        branchBtns.forEach(b => b.classList.toggle('active', b.dataset.branch === branchKey));
+        const pair = branchesData[branchKey];
+        branchComparisonGrid.innerHTML = pair.map((side, idx) => `
+          <div class="rounded-2xl border border-[var(--border-strong)] ${idx === 0 ? 'bg-[var(--card-surface)]' : 'bg-[var(--card-secondary)]'} p-5">
+            <span class="micro-label text-[var(--accent-primary)]">${side.badge}</span>
+            <h3 class="mt-1 text-lg font-extrabold">${side.title}</h3>
+            <ul class="mt-3 space-y-2 text-xs sm:text-sm">
+              ${side.points.map(pt => `<li class="rounded-lg border border-[var(--border-hairline)] bg-[var(--callout-bg)] p-2.5">${pt}</li>`).join('')}
+            </ul>
+          </div>
+        `).join('');
+      }
+
+      branchBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          renderBranches(btn.dataset.branch);
+          exploredState.checkedBranches = true;
+          updateGlobalReadiness();
+        });
+      });
+
+      // --- Section 4B: Command Word Decoder & Exam Checklist ---
+      const cmdBtns = document.querySelectorAll('.cmd-btn');
+      const cmdOutputBox = document.getElementById('cmdOutputBox');
+
+      function renderCommandWord(cmdKey) {
+        cmdBtns.forEach(b => b.classList.toggle('active', b.dataset.cmd === cmdKey));
+        const item = commandWordsData[cmdKey];
+        cmdOutputBox.innerHTML = `
+          <h4 class="font-extrabold text-[var(--accent-primary)]">${item.title}</h4>
+          <p class="mt-1 font-bold">${item.rule}</p>
+          <div class="mt-3 space-y-2 text-xs">
+            <div class="rounded-lg border border-[var(--border-hairline)] bg-[var(--card-secondary)] p-2.5">${item.good}</div>
+            <div class="rounded-lg border border-[var(--border-hairline)] bg-[var(--card-tertiary)] p-2.5">${item.bad}</div>
+          </div>
+        `;
+      }
+
+      cmdBtns.forEach(btn => {
+        btn.addEventListener('click', () => renderCommandWord(btn.dataset.cmd));
+      });
+
+      const examChecks = document.querySelectorAll('.exam-check');
+      const examCheckCounter = document.getElementById('examCheckCounter');
+
+      examChecks.forEach(cb => {
+        cb.addEventListener('change', () => {
+          const checkedCount = Array.from(examChecks).filter(c => c.checked).length;
+          examCheckCounter.textContent = `${checkedCount} / ${examChecks.length} Checked`;
+          updateGlobalReadiness();
+        });
+      });
+
+      // ----------------------------------------------------------------------
+      // 4. GLOBAL MOCK READINESS TRACKER
+      // ----------------------------------------------------------------------
+      const exploredState = {
+        viewedFramework: false,
+        adjustedGrade: false,
+        usedAmplifier: false,
+        testedBlurt: false,
+        checkedBranches: false
+      };
+
+      function updateGlobalReadiness() {
+        let score = 10; // Base starting score
+        if (exploredState.viewedFramework) score += 10;
+        if (exploredState.adjustedGrade) score += 5;
+        if (exploredState.usedAmplifier) score += 10;
+        if (exploredState.testedBlurt) score += 10;
+        if (exploredState.checkedBranches) score += 10;
+
+        // Flipcards (up to 15%)
+        score += Math.round((flippedSet.size / 4) * 15);
+
+        // Sprint tasks (up to 15%)
+        const sprintDone = sprintCompleted.filter(Boolean).length;
+        score += Math.round((sprintDone / 4) * 15);
+
+        // Exam hall checklist (up to 15%)
+        const examDone = Array.from(examChecks).filter(c => c.checked).length;
+        score += Math.round((examDone / examChecks.length) * 15);
+
+        score = Math.min(100, score);
+        document.getElementById('globalReadinessBar').style.width = `${score}%`;
+        document.getElementById('globalReadinessText').textContent = `${score}% Ready`;
+      }
+
+      // Initialize all interactive views on page load
+      renderFramework("1");
+      updateGradeCalibrator();
+      renderAmplifier();
+      renderQuotes();
+      renderSprint();
+      renderBranches("christianity");
+      renderCommandWord("contrasting");
+      updateGlobalReadiness();
+    })();
+  </script>
+</body>
+</html>
